@@ -37,3 +37,17 @@ th {
     background-color: #f70101;
     color: blue;
 }
+
+button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f70101;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+button:hover {
+    background-color: #c50000;
+}
