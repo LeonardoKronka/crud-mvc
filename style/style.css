@@ -1,0 +1,39 @@
+/*Título*/
+h2 {
+    font-size: 36px;
+    color: #f70101;
+    text-align: center;
+    margin-top: 20px;
+}
+/*<a> = Novo usuário animado*/
+a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f70101;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+a:hover {
+    background-color: #c50000;
+}
+
+/*Tabela grossa*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/*th e td grossos e arredondados*/
+th, td {
+    border: 2px solid #000;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #f70101;
+    color: blue;
+}
