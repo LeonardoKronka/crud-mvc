@@ -18,6 +18,8 @@
             <th>Ações</th>
         </tr>
         <?php foreach ($usuarios as $u): ?>
+            <td>
+</td>
             <tr>
                 <td><?= $u['id'] ?></td>
                 <td><?= $u['nome'] ?></td>

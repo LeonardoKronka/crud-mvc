@@ -1,23 +1,27 @@
 /*Título*/
 h2 {
     font-size: 36px;
-    color: #f70101;
+    color: #0d1b6f; /* azul mais forte */
     text-align: center;
     margin-top: 20px;
 }
+
 /*<a> = Novo usuário animado*/
 a {
     display: inline-block;
     padding: 10px 20px;
-    background-color: #f70101;
+    background-color: #1e40af; /* azul moderno */
     color: #fff;
     text-decoration: none;
     border-radius: 5px;
-    transition: background-color 0.3s ease;
+    transition: all 0.3s ease;
     text-align: center;
+    font-weight: bold;
 }
+
 a:hover {
-    background-color: #c50000;
+    background-color: #1d4ed8;
+    transform: scale(1.05);
 }
 
 /*Tabela grossa*/
@@ -25,29 +29,61 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
+    background-color: #ffffff;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2); /* sombra moderna */
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 /*th e td grossos e arredondados*/
 th, td {
-    border: 2px solid #000;
-    padding: 10px;
+    border: 2px solid #1e3a8a; /* borda azul */
+    padding: 12px;
     text-align: left;
 }
+
 th {
-    background-color: #f70101;
-    color: blue;
+    background-color: #1e3a8a; /* azul forte */
+    color: white;
+}
+
+/* Efeito hover nas linhas */
+tr:hover {
+    background-color: #e0e7ff;
+    transition: 0.3s;
 }
 
 button {
     display: inline-block;
-    padding: 10px 20px;
-    background-color: #f70101;
+    padding: 8px 16px;
+    background-color: #1e40af;
     color: #fff;
     text-decoration: none;
     border-radius: 5px;
-    transition: background-color 0.3s ease;
+    transition: all 0.3s ease;
     text-align: center;
+    border: none;
+    cursor: pointer;
 }
+
 button:hover {
-    background-color: #c50000;
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* ============================= */
+/* IMAGEM DOS PRODUTOS */
+/* ============================= */
+
+.img-produto {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #1e3a8a;
+    transition: transform 0.3s ease;
+}
+
+.img-produto:hover {
+    transform: scale(1.2);
 }
